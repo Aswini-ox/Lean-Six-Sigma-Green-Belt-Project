@@ -1,0 +1,6 @@
+process_step,failure_mode,effect,sev,cause,occ,controls,det,action,owner,rpn
+Picking,Wrong SKU picked,RTO / wrong-item complaint,8,No barcode scan validation at pick,5,Manual visual check only,6,Mandatory barcode scan-to-pick before tote close,Warehouse Ops Lead,240
+Packing,Wrong quantity packed,Order accuracy defect,7,No pack-station verification step,4,Spot checks (10% of orders),6,Weight-check + barcode validation at pack station,Warehouse Ops Lead,168
+Inventory,System vs. physical mismatch,False stock availability / stockout,7,No routine cycle counting,5,Annual physical count only,7,Weekly ABC-weighted cycle counting,Inventory Manager,245
+Slotting,Fast movers stored far from pack station,"Excess pick travel time, missed SLA",5,No ABC velocity-based slotting,6,"Static, first-come shelving",4,Re-slot by ABC classification; review quarterly,Warehouse Ops Lead,120
+Dispatch,Late handover to courier,"SLA breach, delivery delay",6,No wave scheduling / batch cutoff discipline,5,"First-in-first-out, ad hoc",5,Wave picking with fixed courier cutoff windows,Dispatch Supervisor,150

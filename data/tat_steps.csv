@@ -1,0 +1,5 @@
+step,before_min,after_min,improvement_pct
+Pick Time,50,33,34.0
+Pack Time,25,17,32.0
+Quality Check (QC) Time,20,12,40.0
+Dispatch Delay,55,28,49.1
